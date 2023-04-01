@@ -1,0 +1,2 @@
+Welcome to the pseudonymous wiki!
+Cryptocurrency owners need this private key to make transactions. Crypto addresses are public and can be browsed on the internet thanks to block explorers. However, many of them remain pseudonymous as the users don’t link their identity to their address.
